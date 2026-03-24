@@ -1,0 +1,9 @@
+Hello world
+
+Git shows U-untrack
+Git shows A -ADDed
+Git shows M-RENAME
+Git shows D-Delete
+!= conflict
+
+
