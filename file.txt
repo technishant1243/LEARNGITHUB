@@ -7,3 +7,12 @@ Git shows D-Delete
 != conflict
 
 
+untrack to A  git add filename
+git add file2.txt
+
+
+
+1.Git CLI= command line
+2.Git GUI= Graphics user interface
+
+
