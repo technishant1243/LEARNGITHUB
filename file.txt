@@ -20,6 +20,10 @@ stage se commit
 git commit -m "message inside it";
 
 
+jiske latop m branch ka name master aa raha hai
+
+git branch -M main(branch ke name yha se changes kar sakte hai);
+
 1.Git CLI= command line
 2.Git GUI= Graphics user interface
 
